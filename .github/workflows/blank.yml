@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ZR Burguer - Cardápio Interativo</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #000; color: #fff; padding: 20px; }
+  h1, h2 { color: #ff7a00; }
+  .item { margin-bottom: 12px; }
+  .preco { color: #ff7a00; font-weight: bold; }
+  .categoria { margin-top: 25px; margin-bottom: 10px; font-size: 22px; color: #fff; text-transform: uppercase; border-bottom: 2px solid #ff7a00; display: inline-block; }
+  a.botao { display: inline-block; margin-top: 8px; padding: 8px 14px; background: #ff7a00; color: #000; font-weight: bold; border-radius: 8px; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>ZR BURGUER</h1>
+
+<!-- Burgers -->
+<h2 class="categoria">BURGERS</h2>
+<div class="item">Tradicional — <span class="preco">R$20</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20TRADICIONAL">Pedir agora</a></div>
+<div class="item">Carne — <span class="preco">R$20</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20CARNE">Pedir agora</a></div>
+<div class="item">Frango — <span class="preco">R$20</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20FRANGO">Pedir agora</a></div>
+<div class="item">Bacon — <span class="preco">R$22</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20BACON">Pedir agora</a></div>
+
+<!-- Especiais -->
+<h2 class="categoria">ESPECIAIS</h2>
+<div class="item">Calabresa — <span class="preco">R$22</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20CALABRESA">Pedir agora</a></div>
+<div class="item">Duplo — <span class="preco">R$28</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20DUPLO">Pedir agora</a></div>
+<div class="item">Catupiry — <span class="preco">R$30</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20BURGUER%20CATUPIRY">Pedir agora</a></div>
+<div class="item">ZR Burguer — <span class="preco">R$50</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20um%20ZR%20BURGUER">Pedir agora</a></div>
+
+<!-- Acompanhamentos -->
+<h2 class="categoria">ACOMPANHAMENTOS</h2>
+<div class="item">Batata 150g — <span class="preco">R$10</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20Batata%20150g">Pedir agora</a></div>
+<div class="item">Batata 250g — <span class="preco">R$24</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20Batata%20250g">Pedir agora</a></div>
+<div class="item">Batata 350g — <span class="preco">R$30</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20Batata%20350g">Pedir agora</a></div>
+<div class="item">Batata com Cheddar e Bacon — <span class="preco">R$36</span><br><a class="botao" href="https://wa.me/5511971450452?text=Quero%20Batata%20com%20Cheddar%20e%20Bacon">Pedir agora</a></div>
+
+<!-- Acréscimos -->
+<h2 class="categoria">ACRÉSCIMOS</h2>
+<div class="item">Hambúrguer — <span class="preco">R$7</span><br><a class="botao" href="https://wa.me/5511971450452?text=Adicionar%20Hamburguer">Adicionar</a></div>
+<div class="item">Bacon — <span class="preco">R$5</span><br><a class
